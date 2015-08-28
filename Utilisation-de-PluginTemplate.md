@@ -1,7 +1,8 @@
 # Ajouter une commande:
 -> fr.ilicos.pluginTemplate.commandExecutor.commands
 Créez une nouvelle class, étendez-là de CommandModel et overridez la fonction executeCommand
-à savoir, le paramètre args ne possède pas la variable commandLabel
+à savoir, le paramètre args ne possède pas la variable commandLabel.
+
 /exemple test miroir 2
 -> args -> {"miroir", "2"}
 
@@ -12,7 +13,8 @@ Ajoutez ensuite votre command au CommandExecutor:
 Vous pouvez créez votre propre commandExecutor, étendez AbstractCommandExecutor, ajoutez vos commandes et ajouter le commandExecutor au mainManager
 -> fr.ilicos.pluginTemplate.MainManager -> setupCommandExecutors())
 
--> fr.ilicos.pluginTemplate.commandExecutor.PluginCommandExecutor -> getLabel() = Premier argument de la commande
+-> fr.ilicos.pluginTemplate.commandExecutor.PluginCommandExecutor -> getLabel() = Premier argument de la commande.
+
 /exemple test miroir 2
 getLabel doit renvoyer "exemple"
 
