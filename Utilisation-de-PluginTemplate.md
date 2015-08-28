@@ -5,7 +5,8 @@ Créez une nouvelle class, étendez-là de CommandModel et overridez la fonction
 
 /exemple test miroir 2
 
--> args -> {"miroir", "2"}
+commandLabel = "test";
+args = {"miroir", "2"};
 
 Toujours pour la fonction executeCommand, si vous avez mis le paramètre needPlayer à true dans le constructeur, vous n'avez pas besoin de tester si le paramètre commandSender est une instance de player, vous pouvez la caster directement en player
 Ajoutez ensuite votre command au CommandExecutor:
